@@ -1,0 +1,209 @@
+/*@import url('https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&display=swap');*/
+.bg-white.border-bottom.py-3 {
+    position: fixed;        /* يخليه ثابت */
+    top: 0;                 /* يثبت الهيدر في أعلى الصفحة */
+    left: 0;
+    width: 100%;            /* يغطي العرض كامل */
+    z-index: 1000;          /* يخليه فوق أي عناصر تانية */
+}
+
+body {
+  padding-top: 80px;      /* ارتفاع الهيدر عشان المحتوى ميدخلش تحته */
+}
+.contact-info:hover{
+  color: red;
+}
+
+
+.contact-heading h2 , .ques h2{
+    color: black;
+    font-size: 30px;
+    font-weight: bolder;
+}
+.cotact-parent{
+    margin: 40px 0 50px 80px;
+}
+.con-info a{
+    color: black;
+    text-decoration: underline;
+}
+.con-info a:hover{
+    text-decoration: underline;
+    color: red;
+}
+.ques form{
+    margin-left: 80px;
+}
+.ques form .full{
+    width: 100%;
+}
+
+.ques form input , textarea{
+    width: 99%;
+    background-color: rgb(240, 233, 233);
+    border: 0;
+    padding:25px 15px;
+    height: 40px;
+    border-radius: 10px;
+}
+.ques form .full input{
+    width: 49%;
+}
+.ques form button{
+    background-color: black;
+    width: 99%;
+    height: 50px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.ques form button a{
+    color: #fff;
+}
+.ques form button:hover{
+    background-color: red;
+}
+.store{
+    padding: 0px 10%;
+}
+
+
+/* Footer Styles */
+.footer a:hover {
+  color: #0d6efd !important;
+}
+.footer .bi {
+  font-size: 1.2rem;
+}
+.foot-icons a{
+    color: #fff;
+    margin-top: 50px;
+}
+.footer-feedback{
+    border: 1px solid rgb(196, 189, 189);
+    border-radius: 10px;
+    padding: 15px 40px;
+    
+    position: relative;
+}
+.imo{
+    position: relative;
+    width: calc((100%/3));
+}
+ 
+.fo-icon{
+    position: absolute;
+    top: 5%;
+    left: -6%;
+}
+.first{
+    margin-left: 20px;
+}
+
+.imoj{
+    margin-left: 50px;
+}
+.left-foot{
+    margin-left: 75%;
+}
+.dis{
+    margin-right: 50px;
+}
+.main{
+    margin-left: 95px;
+}
+.cat{
+    margin-right: 70px;
+}
+
+
+ .btn-categories {
+    background: black;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+  }
+
+  /* الـ sidebar */
+  .sidebar {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: white;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.3);
+    overflow-x: hidden;
+    transition: 0.3s;
+    padding-top: 60px;
+    z-index: 1000;
+  }
+
+  .sidebar a {
+    padding: 15px 25px;
+    text-decoration: none;
+    font-size: 18px;
+    color: black;
+    display: block;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .sidebar a:hover {
+    background: #f4f4f4;
+  }
+
+  .closebtn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 30px;
+    cursor: pointer;
+  }
+  .header-options {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  background-color: transparent;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 150px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  z-index: 1;
+  border-radius: 5px;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+
+/* Show on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.foot-info a:hover{
+    color: red;
+    text-decoration: underline;
+}
